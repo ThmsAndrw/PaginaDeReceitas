@@ -18,7 +18,7 @@ body {
 #page {
     width: 800px;
     padding: 24px;
-    margin: 48px auto;
+    margin: 48px auto 28px;
     background-color: #F0E8C2;
     border-radius: 24px;
 }
@@ -59,4 +59,16 @@ section + section{
 ul{
     list-style: inside;
     padding-left: 10px;
+}
+
+footer p{
+    text-align: center;
+    color: #F0E8C2;
+    font-size: 16px;
+    font-weight: normal;
+    margin-bottom: 48px;
+}
+
+footer img{
+    vertical-align: middle;
 }
